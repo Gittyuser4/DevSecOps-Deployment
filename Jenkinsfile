@@ -25,7 +25,7 @@ pipeline {
 
                 stage('Checkout') {
                     steps {
-                        git branch: 'main', url: 'https://github.com/ravimanchi32/DevSecOps-Deployment.git'
+                        git branch: 'main', url: 'https://github.com/Gittyuser4/DevSecOps-Deployment.git'
                     }
                 }
 
